@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+
+    </head>
+    <body>
+        <script>
+        class Person{
+            constructor(xValue,nameValue){
+                this.x = xValue
+                this.name = nameValue
+            }
+
+              getDetails(){
+                document.write("The value of x is ",  this.x, " value of name is ", this.name, "<br>")
+            }
+        }
+
+    // Objects
+    var martins = new Person(10,"Oladipo Martins")
+    var akash = new Person(20,"Akash kumar roy")
+    var deborah = new Person(30,"Deborah")
+
+    martins.getDetails()
+    akash.getDetails()
+    deborah.getDetails()
+        </script>
+    </body>
+</html>
